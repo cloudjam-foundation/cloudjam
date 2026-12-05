@@ -1,0 +1,64 @@
+syntax = "proto3";
+
+package v1.cloud.worker;
+
+import "buf/validate/validate.proto";
+import "google/protobuf/timestamp.proto";
+import "v1/cloud/worker.proto";
+
+option go_package = "codeberg.org/megakuul/cloudjam/pkg/api/v1/cloud/worker";
+
+message GetRequest {
+  string id = 1 [(buf.validate.field).string = {uuid: true}];
+}
+
+message GetResponse {
+  Worker worker = 1;
+}
+
+message ListRequest {
+  int32 limit = 1 [(buf.validate.field).int32 = {
+    gt: 0
+    lte: 100
+  }];
+  string start_after = 2;
+}
+
+message ListResponse {
+  repeated Worker workers = 1;
+}
+
+message CreateRequest {
+  Worker init = 1;
+}
+
+message CreateResponse {
+  string id = 1 [(buf.validate.field).string = {uuid: true}];
+}
+
+message UpdateRequest {
+  Worker mod = 1;
+}
+
+message UpdateResponse {}
+
+message DeleteRequest {
+  string id = 1 [(buf.validate.field).string = {uuid: true}];
+}
+
+message DeleteResponse {}
+
+message ReportRequest {}
+
+message ReportResponse {}
+
+service WorkerService {
+  rpc Get(GetRequest) returns (GetResponse);
+  rpc List(ListRequest) returns (ListResponse);
+  rpc AggregateStatus(AggregateStatusRequest) returns (AggregateStatusResponse);
+  rpc Create(CreateRequest) returns (CreateResponse);
+  rpc Update(UpdateRequest) returns (UpdateResponse);
+  rpc Delete(DeleteRequest) returns (DeleteResponse);
+
+  rpc ReportStatus(ReportStatusRequest) returns (ReportStatusResponse);
+}

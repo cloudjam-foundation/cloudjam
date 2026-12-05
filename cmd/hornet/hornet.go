@@ -48,8 +48,8 @@ type Options struct {
 func main() {
 	opts := &Options{}
 	cmd := cobra.Command{
-		Short:         "hornet 💥",
-		Long:          "Hornet is a single binary launcher for CloudJam 💥",
+		Short:         "hornet 🐝",
+		Long:          "Hornet is a single binary launcher for the central CloudJam control plane",
 		SilenceUsage:  true,
 		SilenceErrors: true,
 		PersistentPreRunE: func(cmd *cobra.Command, args []string) error {

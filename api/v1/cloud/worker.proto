@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package v1.cloud;
+
+import "buf/validate/validate.proto";
+
+option go_package = "codeberg.org/megakuul/cloudjam/pkg/api/v1/cloud";
+
+message WorkerStatus {
+  repeated string errors = 1;
+  int64 challenge_count = 2;
+  int64 notification_count = 3;
+  double cpu_utilization = 4;
+  double mem_utilization = 5;
+}
+
+message Worker {
+  string scope = 1;
+  string id = 2 [(buf.validate.field).string = {uuid: true}];
+  string provider = 3 [(buf.validate.field).string = {uuid: true}];
+  string name = 4 [
+    (buf.validate.field).string.min_len = 3,
+    (buf.validate.field).string.max_len = 30
+  ];
+  string description = 5 [
+    (buf.validate.field).string.min_len = 0,
+    (buf.validate.field).string.max_len = 50
+  ];
+  string public_key = 6;
+  WorkerStatus status = 7;
+}
