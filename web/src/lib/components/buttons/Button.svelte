@@ -56,9 +56,9 @@
 		className
 	)}
 	{...restProps}
-	onclick={async () => {
+	onclick={async (e) => {
 		if (onclick) {
-			await onclick();
+			await onclick(e);
 		}
 		if (timeoutId) {
 			clearTimeout(timeoutId);
