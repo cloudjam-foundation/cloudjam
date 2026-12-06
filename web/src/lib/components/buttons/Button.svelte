@@ -40,8 +40,8 @@
 
 	const buttonColorByState: Record<ButtonState, string> = {
 		idle: '',
-		success: 'bg-green-600 hover:bg-green-700 text-white',
-		failed: 'bg-red-600 hover:bg-red-700 text-white'
+		success: 'bg-green-600/85 hover:bg-green-700/85 text-white',
+		failed: 'bg-red-600/85 hover:bg-red-700/85 text-white opacity-85'
 	};
 
 	let timeoutId: ReturnType<typeof setTimeout> | null = null;
