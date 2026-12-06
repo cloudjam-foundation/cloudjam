@@ -43,6 +43,8 @@
 		success: 'bg-green-600 hover:bg-green-700 text-white',
 		failed: 'bg-red-600 hover:bg-red-700 text-white'
 	};
+
+	let timeoutId: ReturnType<typeof setTimeout> | null = null;
 </script>
 
 <button
@@ -58,7 +60,10 @@
 		if (onclick) {
 			await onclick();
 		}
-		setTimeout(() => {
+		if (timeoutId) {
+			clearTimeout(timeoutId);
+		}
+		timeoutId = setTimeout(() => {
 			buttonState = 'idle';
 		}, timeout);
 	}}
