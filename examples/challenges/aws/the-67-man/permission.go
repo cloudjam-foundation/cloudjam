@@ -7,7 +7,6 @@ import (
 	"codeberg.org/megakuul/cloudjam/pkg/challenge/aws/services/apigateway"
 	"codeberg.org/megakuul/cloudjam/pkg/challenge/aws/services/dynamodb"
 	"codeberg.org/megakuul/cloudjam/pkg/challenge/aws/services/lambda"
-	"codeberg.org/megakuul/cloudjam/pkg/challenge/aws/services/sqs"
 )
 
 var permissions = policy.Document{
@@ -18,12 +17,6 @@ var permissions = policy.Document{
 			Effect:   policy.Allow,
 			Action:   policy.ActionsFrom(apigateway.ActionsList, apigateway.ActionsRead, apigateway.ActionsWrite),
 			Resource: policy.ARNsFrom("arn:aws:apigateway:*:*:*"),
-		},
-		{
-			Sid:      "SQSAccess",
-			Effect:   policy.Allow,
-			Action:   policy.ActionsFrom(sqs.ActionsTagging, sqs.ActionsRead, sqs.ActionsWrite),
-			Resource: policy.ARNsFrom("arn:aws:sqs:*:*:*"),
 		},
 		{
 			Sid:      "LambdaAccess",

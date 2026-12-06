@@ -16,6 +16,8 @@ This is our six seven bot. It vibes for the 67 and if it ever does a fake one it
 
 My cousin built an api gateway for LinkedIn clout... there is nothing behind it though, give it a goated glow up!
 
+*btw bruv left a note yappin something about we should log 67 access... wtf is he talking about?? maybe just ignore this bs*
+
 
 We'll be sending requests every few seconds. Sometimes we move an arm, sometimes we wanna see the arms, sometimes we just check if you're still alive. What our reqs look like? Figure it out bozo, we don't do friendly manuals around here.
 
@@ -29,7 +31,7 @@ Our moves come one at a time whenever we feel like it, don't trust our timing. M
 When we ask if your system is alive, don't glaze us. If the bot can't move and you say it's fine, you're capping and we will yeet points from your score!
 
 
-On god if you do not keep the 67 clean that is lowkey a red flag
+On god if you do not follow this AWS well architected type shii that is lowkey a red flag! 
 
 
 Kindest regards,

@@ -19,6 +19,8 @@ import (
 	"codeberg.org/megakuul/cloudjam/pkg/challenge/api"
 	"codeberg.org/megakuul/cloudjam/pkg/challenge/aws"
 	"codeberg.org/megakuul/cloudjam/pkg/challenge/aws/services/apigatewayv2"
+	"codeberg.org/megakuul/cloudjam/pkg/challenge/aws/services/dynamodb"
+	"codeberg.org/megakuul/cloudjam/pkg/challenge/aws/services/lambda"
 )
 
 //go:embed brief.md
@@ -26,6 +28,15 @@ var brief []byte
 
 //go:embed clues/clue1.md
 var clue1 []byte
+
+//go:embed clues/clue2.md
+var clue2 []byte
+
+//go:embed clues/clue3.md
+var clue3 []byte
+
+//go:embed clues/clue4.md
+var clue4 []byte
 
 var privkey, _ = ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
 
@@ -80,7 +91,10 @@ type stateResponse struct {
 
 func bootstrap(s *challenge.Scenario) error {
 	s.AddDescription(string(brief))
-	s.AddClue("How to avoid incorrect arm position?", string(clue1), 100)
+	s.AddClue("Translated scroll (genz to plain english)", string(clue1), 100)
+	s.AddClue("Where do I even start?", string(clue2), 300)
+	s.AddClue("How to store data?", string(clue3), 300)
+	s.AddClue("Full Solution", string(clue4), 5000)
 
 	id, err := aws.Create(apigatewayv2.Api{
 		Name:        new("the-67-gateway"),
@@ -161,8 +175,62 @@ func bootstrap(s *challenge.Scenario) error {
 		return true, nil
 	}))
 
-	// TODO add checks to analyze tags, etc from API gateway
-	// TODO add checks for sqs queue
+	s.AddCheck("dynamodb deletion protection", challenge.NewDesignCheck(300,
+		"dynamodb database(s) are present and have deletion protection enabled", func() (bool, error) {
+			tables, err := aws.List[dynamodb.Table]()
+			if err != nil {
+				return false, fmt.Errorf("listing tables: %v", err)
+			}
+			for _, table := range tables {
+				if !*table.DeletionProtectionEnabled {
+					return false, nil
+				}
+			}
+			return len(tables) > 0, nil
+		}))
+
+	s.AddCheck("dynamodb pitr backup", challenge.NewDesignCheck(400,
+		"dynamodb database(s) are present and have pitr backups enabled", func() (bool, error) {
+			tables, err := aws.List[dynamodb.Table]()
+			if err != nil {
+				return false, fmt.Errorf("listing tables: %v", err)
+			}
+			for _, table := range tables {
+				if !*table.PointInTimeRecoverySpecification.PointInTimeRecoveryEnabled {
+					return false, nil
+				}
+			}
+			return len(tables) > 0, nil
+		}))
+
+	s.AddCheck("dynamodb tags", challenge.NewDesignCheck(200,
+		"dynamodb database(s) are tagged properly", func() (bool, error) {
+			tables, err := aws.List[dynamodb.Table]()
+			if err != nil {
+				return false, fmt.Errorf("listing tables: %v", err)
+			}
+			for _, table := range tables {
+				if len(table.Tags) < 1 {
+					return false, nil
+				}
+			}
+			return len(tables) > 0, nil
+		}))
+
+	s.AddCheck("lambda tags", challenge.NewDesignCheck(200,
+		"lambda function(s) are tagged properly", func() (bool, error) {
+			functions, err := aws.List[lambda.Function]()
+			if err != nil {
+				return false, fmt.Errorf("listing functions: %v", err)
+			}
+			for _, function := range functions {
+				if len(function.Tags) < 1 {
+					return false, nil
+				}
+			}
+			return len(functions) > 0, nil
+		}))
+
 	return nil
 }
 

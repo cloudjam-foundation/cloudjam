@@ -4,13 +4,6 @@
 
 <svg id="logo" class={className} viewBox="0 0 2293 2293" fill="none" xmlns="http://www.w3.org/2000/svg">
 	<path
-		d="M339.5 858.108L637.487 562.14L637.494 562.108L1039.45 570.107L1039.44 570.111L1324.41 687.106L1273.03 813.535L1324.52 687.109L1624.51 901.609L1624.47 901.647L1839.76 1116.57L1996.41 1097.61L2218.42 1116.61L2254.41 1332.11L2254.41 1480.61L2246.72 1480.61L2254.41 1480.61L2241.91 1580.11L2174.41 1688.61L1436.91 1704.61L1436.92 1704.6L982.923 1525.61L983 1525.6L982.996 1525.6L982.933 1525.6L982.957 1525.58L679.508 1377.61L679.518 1377.6L411.023 1152.11L411.466 1152L411.02 1152.11L339.5 858.108ZM591.968 1109.32L579.357 1011.4L591.966 1109.32L591.968 1109.32Z"
-		fill-rule="evenodd"
-		clip-rule="evenodd"
-		fill="#EBEBEB"
-		fill-opacity="0.6"
-	/>
-	<path
 		d="M1861.03 794.109L1873.04 1023.61L1839.52 1116.11L1624.52 901.609L1324.52 687.109L1861.03 794.109Z"
 		fill="#EBEBEB"
 		fill-opacity="0.6"
@@ -95,82 +88,78 @@
 	}
 
 	#logo:hover path:nth-of-type(1) {
-		opacity: 0.3;
-	}
-
-	#logo:hover path:nth-of-type(2) {
 		transform: translate(92px, -40px);
+	}
+	#logo:hover path:nth-of-type(2) {
+		transform: translate(-16px, 90px);
 	}
 	#logo:hover path:nth-of-type(3) {
-		transform: translate(-16px, 90px);
-	}
-	#logo:hover path:nth-of-type(4) {
 		transform: translate(-85px, 58px);
 	}
-	#logo:hover path:nth-of-type(5) {
+	#logo:hover path:nth-of-type(4) {
 		transform: translate(-132px, 37px);
 	}
-	#logo:hover path:nth-of-type(6) {
+	#logo:hover path:nth-of-type(5) {
 		transform: translate(-92px, 78px);
 	}
-	#logo:hover path:nth-of-type(7) {
+	#logo:hover path:nth-of-type(6) {
 		transform: translate(-60px, 70px);
 	}
-	#logo:hover path:nth-of-type(8) {
+	#logo:hover path:nth-of-type(7) {
 		transform: translate(-55px, -51px);
 	}
-	#logo:hover path:nth-of-type(9) {
+	#logo:hover path:nth-of-type(8) {
 		transform: translate(50px, -33px);
 	}
-	#logo:hover path:nth-of-type(10) {
+	#logo:hover path:nth-of-type(9) {
 		transform: translate(-133px, 54px);
 	}
-	#logo:hover path:nth-of-type(11) {
+	#logo:hover path:nth-of-type(10) {
 		transform: translate(-78px, 3px);
 	}
-	#logo:hover path:nth-of-type(12) {
+	#logo:hover path:nth-of-type(11) {
 		transform: translate(-105px, 42px);
 	}
-	#logo:hover path:nth-of-type(13) {
+	#logo:hover path:nth-of-type(12) {
 		transform: translate(-51px, 38px);
 	}
-	#logo:hover path:nth-of-type(14) {
+	#logo:hover path:nth-of-type(13) {
 		transform: translate(-70px, -67px);
 	}
-	#logo:hover path:nth-of-type(15) {
+	#logo:hover path:nth-of-type(14) {
 		transform: translate(-16px, 90px);
 	}
-	#logo:hover path:nth-of-type(16) {
+	#logo:hover path:nth-of-type(15) {
 		transform: translate(-81px, 65px);
 	}
-	#logo:hover path:nth-of-type(17) {
+	#logo:hover path:nth-of-type(16) {
 		transform: translate(-101px, -37px);
 	}
-	#logo:hover path:nth-of-type(18) {
+	#logo:hover path:nth-of-type(17) {
 		transform: translate(63px, 22px);
 	}
-	#logo:hover path:nth-of-type(19) {
+	#logo:hover path:nth-of-type(18) {
 		transform: translate(-129px, 30px);
 	}
-	#logo:hover path:nth-of-type(20) {
+	#logo:hover path:nth-of-type(19) {
 		transform: translate(67px, 72px);
 	}
-	#logo:hover path:nth-of-type(21) {
+	#logo:hover path:nth-of-type(20) {
 		transform: translate(92px, -40px);
 	}
-	#logo:hover path:nth-of-type(22) {
+	#logo:hover path:nth-of-type(21) {
 		transform: translate(79px, 50px);
 	}
-	#logo:hover path:nth-of-type(23) {
+	#logo:hover path:nth-of-type(22) {
 		transform: translate(138px, 17px);
 	}
-	#logo:hover path:nth-of-type(24) {
+	#logo:hover path:nth-of-type(23) {
 		transform: translate(106px, 12px);
 	}
-	#logo:hover path:nth-of-type(25) {
+	#logo:hover path:nth-of-type(24) {
 		transform: translate(-7px, -83px);
 	}
-	#logo:hover path:nth-of-type(26) {
+	#logo:hover path:nth-of-type(25) {
 		transform: translate(128px, 61px);
 	}
 </style>

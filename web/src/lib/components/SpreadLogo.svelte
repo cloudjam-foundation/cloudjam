@@ -11,13 +11,6 @@
 	xmlns="http://www.w3.org/2000/svg"
 >
 	<path
-		d="M339.5 858.108L637.487 562.14L637.494 562.108L1039.45 570.107L1039.44 570.111L1324.41 687.106L1273.03 813.535L1324.52 687.109L1624.51 901.609L1624.47 901.647L1839.76 1116.57L1996.41 1097.61L2218.42 1116.61L2254.41 1332.11L2254.41 1480.61L2246.72 1480.61L2254.41 1480.61L2241.91 1580.11L2174.41 1688.61L1436.91 1704.61L1436.92 1704.6L982.923 1525.61L983 1525.6L982.996 1525.6L982.933 1525.6L982.957 1525.58L679.508 1377.61L679.518 1377.6L411.023 1152.11L411.466 1152L411.02 1152.11L339.5 858.108ZM591.968 1109.32L579.357 1011.4L591.966 1109.32L591.968 1109.32Z"
-		fill-rule="evenodd"
-		clip-rule="evenodd"
-		fill="#EBEBEB"
-		fill-opacity="0.6"
-	/>
-	<path
 		d="M1861.03 794.109L1873.04 1023.61L1839.52 1116.11L1624.52 901.609L1324.52 687.109L1861.03 794.109Z"
 		fill="#EBEBEB"
 		fill-opacity="0.6"
@@ -102,83 +95,79 @@
 		transition: all 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
 	}
 
-	#logo:hover path:nth-of-type(1) {
-		opacity: 0.3;
-	}
-
-	#logo path:nth-of-type(2) {
+	#logo path:nth-of-type(1) {
 		transform: translate(calc(92px * var(--spread)), calc(-40px * var(--spread)));
+	}
+	#logo path:nth-of-type(2) {
+		transform: translate(calc(-16px * var(--spread)), calc(90px * var(--spread)));
 	}
 	#logo path:nth-of-type(3) {
-		transform: translate(calc(-16px * var(--spread)), calc(90px * var(--spread)));
-	}
-	#logo path:nth-of-type(4) {
 		transform: translate(calc(-85px * var(--spread)), calc(58px * var(--spread)));
 	}
-	#logo path:nth-of-type(5) {
+	#logo path:nth-of-type(4) {
 		transform: translate(calc(-132px * var(--spread)), calc(37px * var(--spread)));
 	}
-	#logo path:nth-of-type(6) {
+	#logo path:nth-of-type(5) {
 		transform: translate(calc(-92px * var(--spread)), calc(78px * var(--spread)));
 	}
-	#logo path:nth-of-type(7) {
+	#logo path:nth-of-type(6) {
 		transform: translate(calc(-60px * var(--spread)), calc(70px * var(--spread)));
 	}
-	#logo path:nth-of-type(8) {
+	#logo path:nth-of-type(7) {
 		transform: translate(calc(-55px * var(--spread)), calc(-51px * var(--spread)));
 	}
-	#logo path:nth-of-type(9) {
+	#logo path:nth-of-type(8) {
 		transform: translate(calc(50px * var(--spread)), calc(-33px * var(--spread)));
 	}
-	#logo path:nth-of-type(10) {
+	#logo path:nth-of-type(9) {
 		transform: translate(calc(-133px * var(--spread)), calc(54px * var(--spread)));
 	}
-	#logo path:nth-of-type(11) {
+	#logo path:nth-of-type(10) {
 		transform: translate(calc(-78px * var(--spread)), calc(3px * var(--spread)));
 	}
-	#logo path:nth-of-type(12) {
+	#logo path:nth-of-type(11) {
 		transform: translate(calc(-105px * var(--spread)), calc(42px * var(--spread)));
 	}
-	#logo path:nth-of-type(13) {
+	#logo path:nth-of-type(12) {
 		transform: translate(calc(-51px * var(--spread)), calc(38px * var(--spread)));
 	}
-	#logo path:nth-of-type(14) {
+	#logo path:nth-of-type(13) {
 		transform: translate(calc(-70px * var(--spread)), calc(-67px * var(--spread)));
 	}
-	#logo path:nth-of-type(15) {
+	#logo path:nth-of-type(14) {
 		transform: translate(calc(-16px * var(--spread)), calc(90px * var(--spread)));
 	}
-	#logo path:nth-of-type(16) {
+	#logo path:nth-of-type(15) {
 		transform: translate(calc(-81px * var(--spread)), calc(65px * var(--spread)));
 	}
-	#logo path:nth-of-type(17) {
+	#logo path:nth-of-type(16) {
 		transform: translate(calc(-101px * var(--spread)), calc(-37px * var(--spread)));
 	}
-	#logo path:nth-of-type(18) {
+	#logo path:nth-of-type(17) {
 		transform: translate(calc(63px * var(--spread)), calc(22px * var(--spread)));
 	}
-	#logo path:nth-of-type(19) {
+	#logo path:nth-of-type(18) {
 		transform: translate(calc(-129px * var(--spread)), calc(30px * var(--spread)));
 	}
-	#logo path:nth-of-type(20) {
+	#logo path:nth-of-type(19) {
 		transform: translate(calc(67px * var(--spread)), calc(72px * var(--spread)));
 	}
-	#logo path:nth-of-type(21) {
+	#logo path:nth-of-type(20) {
 		transform: translate(calc(92px * var(--spread)), calc(-40px * var(--spread)));
 	}
-	#logo path:nth-of-type(22) {
+	#logo path:nth-of-type(21) {
 		transform: translate(calc(79px * var(--spread)), calc(50px * var(--spread)));
 	}
-	#logo path:nth-of-type(23) {
+	#logo path:nth-of-type(22) {
 		transform: translate(calc(138px * var(--spread)), calc(17px * var(--spread)));
 	}
-	#logo path:nth-of-type(24) {
+	#logo path:nth-of-type(23) {
 		transform: translate(calc(106px * var(--spread)), calc(12px * var(--spread)));
 	}
-	#logo path:nth-of-type(25) {
+	#logo path:nth-of-type(24) {
 		transform: translate(calc(-7px * var(--spread)), calc(-83px * var(--spread)));
 	}
-	#logo path:nth-of-type(26) {
+	#logo path:nth-of-type(25) {
 		transform: translate(calc(128px * var(--spread)), calc(61px * var(--spread)));
 	}
 </style>
