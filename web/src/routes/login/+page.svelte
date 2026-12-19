@@ -11,7 +11,7 @@
 	import { loadActive } from '$lib/auth.svelte';
 	import SpreadLogo from '$lib/components/SpreadLogo.svelte';
 
-	let loginState: SubmitState = $state({ error: '', loading: false, forbidden: false });
+	let loginState: SubmitState = $state({ status: 'idle' });
 	let loginRequest = $state(create(LoginRequestSchema, {}));
 
 	let explosion = $state(false);
@@ -43,7 +43,7 @@
 			<h1 class="text-4xl opacity-80">CloudJam Login</h1>
 			<Input bind:value={loginRequest.email} placeholder="Please enter your Email" type="email" />
 			<Input bind:value={loginRequest.password} placeholder="Please enter your Password" type="password" />
-			<Button class="w-full" type="submit" variant="primary" processing={loginState.loading}>Login</Button>
+			<Button class="w-full" type="submit" variant="primary" processing={loginState.status === 'loading'}>Login</Button>
 			{#if loginState.error}
 				<Alert class="w-full" title="Authentication failed" message={loginState.error} animation={true} />
 			{/if}
